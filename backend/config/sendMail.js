@@ -8,7 +8,7 @@ const transporter = nodemailer.createTransport({
     user: process.env.USER_EMAIL,
     pass: process.env.USER_PASSWORD,
   },
-});
+})
 
 const sendMail = async (to,otp) => {
      await transporter.sendMail({
